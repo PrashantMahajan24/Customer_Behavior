@@ -1,4 +1,4 @@
-# 📊 Data Analytics Project
+# 📊 Customer_behavior_Project
 
 ## Dataset
 
